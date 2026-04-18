@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<nav>
+        <div class="navbar bg-base-100 shadow-sm">
+  <div class="flex-1">
+    <a class="btn btn-ghost text-xl">daisyUI</a>
+  </div>
+  <div class="flex-none">
+    <div class="dropdown dropdown-end">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+        <div class="indicator">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" /> </svg>
+          <span class="badge badge-sm indicator-item">8</span>
+        </div>
+      </div>
+      <div
+        tabindex="0"
+        class="card card-compact dropdown-content bg-base-100 z-1 mt-3 w-52 shadow">
+        <div class="card-body">
+          <span class="text-lg font-bold">8 Items</span>
+          <span class="text-info">Subtotal: $999</span>
+          <div class="card-actions">
+            <button class="btn btn-primary btn-block">View cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="dropdown dropdown-end">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-circle avatar">
+        <div class="w-10 rounded-full">
+          <img
+            alt="Tailwind CSS Navbar component"
+            src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp" />
+        </div>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li>
+          <a class="justify-between">
+            Profile
+            <span class="badge">New</span>
+          </a>
+        </li>
+        <li><a>Settings</a></li>
+        <li><a>Logout</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+</nav>
+
+
+<div class="flex justify-start ml-5 mt-10 gap-5" >
+<div>
+            <!-- Open the modal using ID.showModal() method -->
+<button class="btn btn-primary" onclick="my_modal_1.showModal()">Add Product</button>
+<dialog id="my_modal_1" class="modal">
+  <div class="modal-box">
+    <div class="flex justify-center flex-col gap-4" >
+        <div class="flex gap-4 items-center w-full justify-center" >
+            <input type="text" class="input input-accent w-full" id="inputName" placeholder="Enter Product Name">
+            <input type="text" class="input input-accent w-full" id="inputDescription" placeholder="Enter Product Description">
+        </div>
+        <div class="flex gap-4 w-full justify-center items-center" >
+            <input type="text" class="input input-accent w-full" id="inputPrice" placeholder="Enter Product Price">
+            <input type="text" class="input input-accent w-full" id="inputCategory" placeholder="Enter Product Category">
+        </div>
+
+   <div>
+    <input type="text" class="input input-accent w-full" id="inputImg" placeholder="Enter Product Img URL">
+   </div>
+
+        <button id="btn1" class="btn btn-primary" >Add Product</button>
+    </div>
+</div>
+
+  <form method="dialog" class="modal-backdrop">
+    <button>close</button>
+  </form>
+</dialog>
+</div>
+
+
+
+<div>
+            <!-- Open the modal using ID.showModal() method -->
+<button class="btn btn-primary" onclick="my_modal_2.showModal()">Add User</button>
+<dialog id="my_modal_2" class="modal">
+  <div class="modal-box">
+    <div class="flex justify-center flex-col gap-4" >
+        <div class="flex gap-4 items-center w-full justify-center" >
+            <input type="text" class="input input-accent w-full" id="inputUsername" placeholder="Enter User Name">
+            <input type="text" class="input input-accent w-full" id="inputUserdescription" placeholder="Enter User Description">
+        </div>
+        <div class="flex gap-4 w-full justify-center items-center" >
+            <input type="text" class="input input-accent w-full" id="inputCountry" placeholder="Enter User Country">
+            <input type="text" class="input input-accent w-full" id="inputJob" placeholder="Enter User Job">
+        </div>
+        <div>
+                      <input type="text" class="input input-accent w-full" id="inputUserimg" placeholder="Enter User Img URL">
+        </div>
+
+
+
+        <button id="btn2" class="btn btn-primary" >Add User</button>
+    </div>
+</div>
+  <form method="dialog" class="modal-backdrop">
+    <button>close</button>
+  </form>
+</dialog>
+</div>
+
+</div>
+
+<div class="overflow-x-auto">
+  <table class="table">
+    <!-- head -->
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+        <th>Job</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody id="tbody" >
+
+
+
+    </tbody>
+  </table>
+</div>
+
+
+    <div id="parent" class="flex flex-wrap justify-center h-screen mt-10 gap-5" >
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

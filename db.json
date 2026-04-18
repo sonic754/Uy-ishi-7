@@ -1,0 +1,167 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "iPhone 13",
+      "description": "Apple tomonidan ishlab chiqarilgan kuchli va zamonaviy smartfon.",
+      "price": 999,
+      "category": "Smartphone",
+      "img": "https://minapi.beemarket.uz/prod-media/productImages/1718283301rRQqMDU4fM76.webp"
+    },
+    {
+      "id": "2",
+      "name": "Samsung Galaxy S22",
+      "description": "Android asosida ishlovchi yuqori sifatli flagman telefon.",
+      "price": 850,
+      "category": "Smartphone",
+      "img": "https://images.uzum.uz/cjs85tsjvf2hdh3eud10/original.jpg"
+    },
+    {
+      "id": "3",
+      "name": "MacBook Pro M2",
+      "description": "Apple M2 chip bilan jihozlangan kuchli noutbuk.",
+      "price": 1800,
+      "category": "Laptop",
+      "img": "https://olcha.uz/image/original/products/2022-08-15/noutbuk-apple-macbook-pro-13-m2-8512gb-99045-0.jpeg"
+    },
+    {
+      "id": "4",
+      "name": "Dell XPS 13",
+      "description": "Yengil va kuchli ultrabook noutbuk.",
+      "price": 1400,
+      "category": "Laptop",
+      "img": "https://olcha.uz/image/600x600/products/2022-08-01/noutbuk-dell-xps-13-9310-i7-1165g7-16512gb-ssd-134-87164-0.jpeg"
+    },
+    {
+      "id": "5",
+      "name": "Sony WH-1000XM5",
+      "description": "Shovqinni bekor qiluvchi yuqori sifatli quloqchin.",
+      "price": 400,
+      "category": "Headphones",
+      "img": "https://minapi.beemarket.uz/prod-media/productImages/1746530966fCvi9wmG1hT3.webp"
+    },
+    {
+      "id": "6",
+      "name": "Apple Watch Series 8",
+      "description": "Sog‘liqni kuzatuvchi aqlli soat.",
+      "price": 500,
+      "category": "Smartwatch",
+      "img": "https://cdn.mediapark.uz/imgs/600x600_cb7b93fd-30a6-4473-b124-f1fe464d7d4f_df3185529dcc94bbfdf96960fc2849ab436d0002c559373d0f1515daf753c5f5.jpg.webp"
+    },
+    {
+      "id": "7",
+      "name": "iPad Air",
+      "description": "Yengil va kuchli planshet, o‘qish va ishlash uchun ideal.",
+      "price": 700,
+      "category": "Tablet",
+      "img": "https://castore.uz/upload/iblock/f8d/qal1kbpe18fqhizb3a0zeicyqnbp9vwv/planshet-apple-ipad-air-wi-fi-256gb-space-grey.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Logitech MX Master 3",
+      "description": "Professional darajadagi simsiz sichqoncha.",
+      "price": 120,
+      "category": "Accessory",
+      "img": "https://nout.uz/wp-content/uploads/2025/06/logitech-mx-3s-2.png"
+    },
+    {
+      "id": "9",
+      "name": "Samsung 4K Monitor",
+      "description": "Yuqori aniqlikdagi 4K displey monitor.",
+      "price": 600,
+      "category": "Monitor",
+      "img": "https://icd.uz/upload/iblock/cdc/ovzv8ehgf1pp2a5ishnrv70ngaqpp7vb.png"
+    },
+    {
+      "id": "10",
+      "name": "PlayStation 5 Slim",
+      "description": "Yangi avlod o‘yin konsoli.",
+      "price": 750,
+      "category": "Gaming",
+      "img": "https://castore.uz/upload/iblock/327/dv79x087qzwii5n0j2cm1awwxxpibauq/igrovaya-pristavka-sony-ps5-slim-1tb-1.webp"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Ali",
+      "description": "Frontend developer with React experience",
+      "country": "Uzbekistan",
+      "job": "Frontend Developer",
+      "img": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    {
+      "id": "2",
+      "name": "John Smith",
+      "description": "Backend engineer specializing in Node.js",
+      "country": "USA",
+      "job": "Backend Developer",
+      "img": "https://randomuser.me/api/portraits/men/2.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Maria",
+      "description": "Fullstack developer and tech blogger",
+      "country": "Spain",
+      "job": "Fullstack Developer",
+      "img": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Lee",
+      "description": "Creative UI/UX designer",
+      "country": "South Korea",
+      "job": "UI/UX Designer",
+      "img": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Ahmed",
+      "description": "Cybersecurity specialist",
+      "country": "UAE",
+      "job": "Security Engineer",
+      "img": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Sara",
+      "description": "Data analyst and visualization expert",
+      "country": "Germany",
+      "job": "Data Analyst",
+      "img": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Ivan",
+      "description": "DevOps engineer with cloud experience",
+      "country": "Russia",
+      "job": "DevOps Engineer",
+      "img": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Lina",
+      "description": "Mobile app developer (Flutter & Kotlin)",
+      "country": "India",
+      "job": "Mobile Developer",
+      "img": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Tom",
+      "description": "AI/ML engineer working on neural networks",
+      "country": "UK",
+      "job": "AI Engineer",
+      "img": "https://randomuser.me/api/portraits/men/9.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Julia",
+      "description": "Experienced product manager in tech",
+      "country": "Canada",
+      "job": "Product Manager",
+      "img": "https://randomuser.me/api/portraits/women/10.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
